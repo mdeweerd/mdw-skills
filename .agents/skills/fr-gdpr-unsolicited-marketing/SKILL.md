@@ -1,6 +1,6 @@
 ---
 name: fr-gdpr-unsolicited-marketing
-description: Handle unsolicited commercial contacts in France (cold calls, SMS, emails) under the GDPR and French law. Identify the caller or sender, verify the company against official registers, find the privacy or DPO contact, write GDPR rights requests (Art. 14, 15, 17, 21), never use tracking links or pixels, analyse unsubscribe-link wording, qualify mass mailings, and file SignalConso reports and CNIL complaints. Load for any unsolicited marketing message, cold call about energy renovation, GDPR rights request, DPO search, or CNIL complaint preparation.
+description: Handle unsolicited commercial contacts in France (cold calls, SMS, emails) under the GDPR and French law. Identify the caller or sender, verify the company against official registers, find the privacy or DPO contact, write a GDPR rights request (Art. 14, 15, 17, 21), never use tracking links or pixels, analyse unsubscribe-link wording, qualify mass mailings, and file SignalConso reports and CNIL complaints. Load for any unsolicited marketing message, cold call about energy renovation, GDPR rights request, DPO search, or CNIL complaint preparation.
 license: CC BY-ND 4.0 with additional restrictions (Skill Protection License, see LICENSE in this directory)
 metadata:
   author: mdeweerd
@@ -11,9 +11,9 @@ metadata:
   tags: gdpr, rgpd, france, unsolicited-email, telemarketing, signalconso, cnil, dpo, tracking-pixels
 ---
 
-# Handle unsolicited marketing under French law: identification, GDPR requests, complaints
+# Handle unsolicited marketing under French law: identification, GDPR rights request, complaints
 
-French law applies (RGPD, loi Informatique et Libertés, code des postes et des communications électroniques, code de la consommation). The French legal terminology is authoritative, and the templates aimed at French recipients or French authorities are written in French on purpose: send them as they are. This skill prepares cessation-of-contact requests, GDPR rights requests, SignalConso reports and CNIL complaints after an unsolicited commercial call or email, with reasoned identification of the caller or sender, diligent verification of the company, privacy-contact research and anonymisation of the message body.
+French law applies (RGPD, loi Informatique et Libertés, code des postes et des communications électroniques, code de la consommation). The French legal terminology is authoritative, and the templates aimed at French recipients or French authorities are written in French on purpose: send them as they are. This skill prepares a cessation-of-contact request, a GDPR rights request, SignalConso reports and CNIL complaints after an unsolicited commercial call or email, with reasoned identification of the caller or sender, diligent verification of the company, privacy-contact research and anonymisation of the message body.
 
 ## When to Use
 
@@ -339,7 +339,7 @@ Regards,
 Deadlines (Art. 12(3) GDPR, re-verify the text in force):
 
 - The reply is due within one month of receipt of the request. Compute the exact deadline date at sending and register it (calendar/agenda, or the existing monitoring routine).
-- An extension by two further months is possible for numerous or complex requests, only if the controller informs the data subject, within the first month, of the reasons for the extension. Without that information within the first month, the failure to answer is already constituted.
+- An extension by two further months is possible for numerous or complex cases, only if the controller informs the data subject, within the first month, of the reasons for the extension. Without that information within the first month, the failure to answer is already constituted.
 
 At the deadline, check the reply and act:
 
@@ -446,7 +446,7 @@ For any CNIL complaint (no answer to a rights request within one month, prospect
 1. Online form: https://demarche.services.cnil.fr/plaintes/plainte-en-ligne/
 2. Language: the complaint is written in French — the teleservice and the examination are French — even if the prior GDPR request (Model D) carried a translation for a foreign sender.
 3. Attachments: 5 MB max per file; accepted formats pdf, png, jpeg, jpg, doc, docx, rtf, txt, odt, xls, xlsx, csv, ods; .eml and .html are refused: convert everything to PDF first.
-4. Structure the text as "objet / situation rencontrée", with dates, the legal articles and the traceable steps (first request, deadline, absence of answer); when applicable, the repeated and continuous character of the breaches and the graduated escalation of the requests. The complaint PDF attached as a piece carries the full structure: identification of the target organisation (SIREN, register and DPO-directory checks with dates), reasoned breaches, annexes table.
+4. Structure the text as "objet / situation rencontrée", with dates, the legal articles and the traceable steps (first request, deadline, absence of answer); when applicable, the repeated and continuous character of the breaches and the graduated escalation of the demands. The complaint PDF attached as a piece carries the full structure: identification of the target organisation (SIREN, register and DPO-directory checks with dates), reasoned breaches, annexes table.
 5. Keep the complaint reference returned by the service for follow-up.
 
 ## Common Pitfalls

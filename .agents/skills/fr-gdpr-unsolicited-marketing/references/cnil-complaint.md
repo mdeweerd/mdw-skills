@@ -95,7 +95,7 @@ Write a self-contained text (the examiner reads this field before opening the at
    attached annexes.
 9. Parallel actions: state « aucune » if that is the case (CNIL complaint, court, other
    authority).
-10. Requests to the CNIL, graduated: stop the prospecting and confirm the deletion of the data;
+10. Demands to the CNIL, graduated: stop the prospecting and confirm the deletion of the data;
     find the breaches and use the corrective or sanction powers (Art. 58); check the general
     compliance (traceability of consents, information at collection, respect of the objection)
     and keep the complainant informed.
@@ -121,7 +121,7 @@ single PDF dossier, item by item: complaint + chronology + annexes). Proven stru
 7. Alleged breaches (a, b, c, d...), each in a reasoned paragraph with its legal basis.
 8. « Repeated and continuous character » section when applicable (point 6 above), with the
    graduated escalation of the steps.
-9. Numbered requests to the CNIL (point 10 above).
+9. Numbered demands to the CNIL (point 10 above).
 10. Closing formula and signature.
 11. Annexes table: annexe | date | description | original file.
 
