@@ -9,6 +9,7 @@ agent environment.
 | Skill | Purpose |
 |---|---|
 | ai-act-ui-transparency | EU AI Act (Regulation (EU) 2024/1689) design requirements for conversational AI UIs: interaction transparency (Art. 50(1)), prohibited practices (Art. 5), generated-content labelling (Art. 50(2)-(4)) |
+| fr-gdpr-unsolicited-marketing | Unsolicited commercial contacts in France (cold calls, SMS, emails) under GDPR and French law: sender identification and company verification, unsubscribe-link and tracking-pixel analysis (Art. 82 loi I&L), GDPR rights requests (Art. 14, 15, 17, 21), SignalConso reports and CNIL complaints |
 
 ## Repository structure
 
